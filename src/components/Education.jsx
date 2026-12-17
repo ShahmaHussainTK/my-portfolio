@@ -9,7 +9,7 @@ const Education = () => {
 
         <div className="education-heading">
           <h4>MY JOURNEY</h4>
-          <h2>Education & Training</h2>
+          <h2>Education & Internship</h2>
         </div>
 
         <div className="education-timeline">

@@ -81,7 +81,28 @@ const Projects = () => {
               Python | MySQL
             </p>
           </div>
+         {/* Project 4 */}
+          <div className="project-card">
+            <h3>Budget Buddy</h3>
+            <h4>Personal Expense Tracker</h4>
 
+            <p>
+              A personal finance management application designed to help users track income,
+               manage expenses, monitor spending habits, and maintain better control over their budgets.
+            </p>
+
+            <p className="tech-stack">
+              HTML | CSS | Javascript | Bootstrap
+            </p>
+
+            <a
+              href="https://github.com/ShahmaHussainTK/BudgetBuddy"
+              target="_blank"
+              rel="noreferrer"
+            >
+              View on GitHub ↗
+            </a>
+          </div>
         </div>
       </div>
     </section>

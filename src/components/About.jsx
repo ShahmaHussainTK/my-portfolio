@@ -11,7 +11,7 @@ const About = () => {
   I have practical knowledge of HTML, CSS, JavaScript, React.js, Node.js,
   Express.js and MySQL.
 
-  Through my MERN Stack Development training at Techolas Technologies
+  Through my MERN Stack Development Internship at Techolas Technologies
   and academic projects, I've gained hands-on experience in developing
   web applications, solving problems and exploring new technologies.
   I'm eager to apply my skills, learn from real-world challenges and
