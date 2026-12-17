@@ -1,0 +1,21 @@
+/* Apply to all elements */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Smooth scrolling and fixed navbar offset */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px;
+}
+
+/* Global page styles */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #F7F7F5;
+  color: #111111;
+  overflow-x: clip;
+}
